@@ -54,7 +54,7 @@ print(col.describe())
 # min         32.100000      13.100000         172.000000  2700.000000
 # 25%         39.500000      15.600000         190.000000  3550.000000
 # 50%         44.500000      17.300000         197.000000  4050.000000
-# 75%         48.600000      18.700000         213.000000  4775.000000
+# 75%         52.600000      18.700000         213.000000  4775.000000
 # max         59.600000      21.500000         231.000000  6300.000000
 
 
@@ -66,7 +66,7 @@ conclusion = 'ozimiz yozganda nuqtadan keyin koproq raqam yani more accurate'
 x = df.groupby('species')['bill_length_mm'].mean()
 # species
 # Adelie       38.823973
-# Chinstrap    48.833824
+# Chinstrap    52.833824
 # Gentoo       47.568067
 # shunaqa qilib qaytarib berdi, this is mean
 
